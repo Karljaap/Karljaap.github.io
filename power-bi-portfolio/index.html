@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de dashboards de Power BI creados por Karl Janampa.">
+  <meta name="theme-color" content="#142b49">
+  <title>Portafolio Power BI | Karl Janampa</title>
+  <link rel="icon" href="../assets/img/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/portfolio.css" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">Karl Janampa<span>.</span></a>
+    <a class="back-link" href="../index.html"><i class="bi bi-arrow-left"></i> Sitio principal</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Portafolio</p>
+      <h1>Power BI</h1>
+      <p>Informes interactivos para explorar datos y resultados.</p>
+    </section>
+
+    <section class="project-section" id="proyectos" aria-label="Informes Power BI">
+      <div class="project-grid" id="report-grid" aria-live="polite"></div>
+      <section class="report-detail" id="report-detail" aria-live="polite" hidden>
+        <button class="back-link detail-back" id="back-to-grid" type="button"><i class="bi bi-arrow-left"></i> Todos los informes</button>
+        <h2 id="detail-title"></h2>
+        <p class="detail-summary" id="detail-summary"></p>
+        <div class="report-viewer" id="report-viewer"></div>
+        <div class="screenshot-gallery" id="screenshot-gallery" hidden>
+          <h3>Vistas del informe</h3>
+          <div class="screenshot-grid" id="screenshot-grid"></div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Karl Willem Janampa Aparicio</span>
+  </footer>
+
+  <script src="assets/js/reports.js"></script>
+  <script src="assets/js/portfolio.js"></script>
+</body>
+</html>

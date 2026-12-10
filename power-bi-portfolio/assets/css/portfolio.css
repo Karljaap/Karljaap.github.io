@@ -1,0 +1,298 @@
+:root {
+  --navy: #142b49;
+  --blue: #1d5f86;
+  --teal: #167d8d;
+  --page: #f5f8fb;
+  --ink: #344357;
+  --muted: #65758b;
+  --line: #dce5ed;
+  --white: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--page);
+  color: var(--ink);
+  font-family: "DM Sans", "Segoe UI", sans-serif;
+  line-height: 1.6;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2 {
+  color: var(--navy);
+  font-family: "Manrope", "Segoe UI", sans-serif;
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.site-header,
+.site-footer {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  max-width: 1050px;
+  padding: 1.25rem clamp(1.25rem, 5vw, 3rem);
+}
+
+.site-header {
+  min-height: 72px;
+}
+
+.brand {
+  color: var(--navy);
+  font-family: "Manrope", "Segoe UI", sans-serif;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  text-decoration: none;
+}
+
+.brand span {
+  color: var(--teal);
+}
+
+.back-link {
+  align-items: center;
+  background: none;
+  border: 0;
+  color: var(--muted);
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  gap: 0.45rem;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: var(--teal);
+}
+
+.hero,
+.project-section {
+  margin: 0 auto;
+  max-width: 1050px;
+  padding-left: clamp(1.25rem, 5vw, 3rem);
+  padding-right: clamp(1.25rem, 5vw, 3rem);
+}
+
+.hero {
+  padding-bottom: 2rem;
+  padding-top: clamp(3rem, 7vw, 5.5rem);
+}
+
+.eyebrow {
+  color: var(--teal);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  margin: 0 0 0.6rem;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  font-weight: 800;
+}
+
+.hero > p:last-child {
+  color: var(--muted);
+  font-size: 1.05rem;
+  margin: 0.8rem 0 0;
+}
+
+.project-section {
+  padding-bottom: 5rem;
+  padding-top: 1.25rem;
+}
+
+.project-grid {
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+}
+
+.project-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: inherit;
+  cursor: pointer;
+  display: grid;
+  gap: 0;
+  grid-template-columns: minmax(0, 1fr) auto;
+  overflow: hidden;
+  padding: 0;
+  text-align: left;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+  width: 100%;
+}
+
+.project-card:hover {
+  border-color: #b6cbd6;
+  box-shadow: 0 8px 24px rgb(20 43 73 / 7%);
+  transform: translateY(-1px);
+}
+
+.project-cover {
+  aspect-ratio: 16 / 9;
+  grid-column: 1 / -1;
+  object-fit: cover;
+  width: 100%;
+}
+
+.project-copy {
+  display: grid;
+  gap: 0.25rem;
+  padding: 1rem 0 1.1rem 1rem;
+}
+
+.project-copy strong {
+  color: var(--navy);
+  font-family: "Manrope", "Segoe UI", sans-serif;
+  font-size: 0.98rem;
+  font-weight: 800;
+}
+
+.project-copy > span {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.project-arrow {
+  color: var(--blue);
+  margin: 0 1rem 0 0.5rem;
+}
+
+.report-detail {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  margin-top: 1.25rem;
+  padding: clamp(1.1rem, 3vw, 1.75rem);
+  scroll-margin-top: 1rem;
+}
+
+.detail-back {
+  margin-bottom: 1.3rem;
+  padding: 0;
+}
+
+.report-detail h2 {
+  font-size: clamp(1.45rem, 3vw, 1.9rem);
+}
+
+.detail-summary {
+  color: var(--muted);
+  margin: 0.55rem 0 1.2rem;
+}
+
+.report-viewer {
+  margin-top: 1rem;
+}
+
+.report-viewer:empty {
+  display: none;
+}
+
+.embed-frame {
+  aspect-ratio: 16 / 9;
+  background: #eef2f5;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.embed-frame iframe {
+  border: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.viewer-placeholder {
+  background: #f3f6f8;
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 0.88rem;
+  margin: 0;
+  padding: 0.85rem 1rem;
+}
+
+.screenshot-gallery {
+  margin-top: 1.5rem;
+}
+
+.screenshot-gallery h3 {
+  color: var(--navy);
+  font-family: "Manrope", "Segoe UI", sans-serif;
+  font-size: 1rem;
+  margin: 0 0 0.7rem;
+}
+
+.screenshot-grid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+}
+
+.screenshot-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  color: var(--ink);
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.screenshot-card img {
+  aspect-ratio: 16 / 9;
+  display: block;
+  object-fit: cover;
+  width: 100%;
+}
+
+.screenshot-card span {
+  display: block;
+  font-size: 0.82rem;
+  padding: 0.5rem 0.7rem;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+@media (max-width: 520px) {
+  .project-card {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .project-copy {
+    padding-left: 0.9rem;
+  }
+
+  .project-arrow {
+    margin-right: 0.9rem;
+  }
+}
